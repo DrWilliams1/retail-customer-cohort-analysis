@@ -1,0 +1,3 @@
+duplicate_policy,source_rows,complete_month_positive_sales_gbp
+retain all source rows,541909,10027891.864
+one copy of exact eight-column rows,536641,10004320.474

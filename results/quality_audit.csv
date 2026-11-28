@@ -1,0 +1,4 @@
+row_class,n_rows,signed_invoice_value_gbp,missing_customer_rows
+positive_sale,530104,10666684.5440,132220
+cancellation_credit,9288,-896812.4900,383
+non_positive_price,2517,-22124.1200,2477

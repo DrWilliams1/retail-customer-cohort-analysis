@@ -1,0 +1,14 @@
+{
+  "complete_period_end_exclusive": "2011-12-01",
+  "cohort_definition": "first observed positive purchase month",
+  "cohort_denominator": "fixed original identified cohort size",
+  "unobserved_cells": "missing, not zero",
+  "duplicate_policy": "retain all source rows; exact-row-deduplication sensitivity provided",
+  "monetary_precision": "DECIMAL(18,4) prices and DECIMAL(24,4) line values",
+  "csv_sha256": "959c8b3847939247e4007cbbd6dfcf3fdc78bc8236a08eba94565e15679914d8",
+  "zip_sha256": "f5385cbb54bbebf7196389109c6b0621faab0c304e3702548165e71c84aede8b",
+  "original_workbook_sha256": "43465a06f2ccf7c8b5bd2892bc7defb52f97487934fe93b16ae4c3936424676d",
+  "sql_engine": "Apache Spark",
+  "data_route": "bundled normalized CSV",
+  "databricks_workspace_execution": false
+}

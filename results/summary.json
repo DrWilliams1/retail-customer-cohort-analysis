@@ -1,0 +1,17 @@
+{
+  "source_rows": 541909,
+  "missing_customer_rows": 135080,
+  "missing_description_rows": 1454,
+  "exact_duplicate_rows": 5268,
+  "complete_months": 12,
+  "complete_month_positive_sales_gbp": 10027891.864,
+  "complete_month_cancellation_credit_gbp": 691687.82,
+  "identified_positive_sales_coverage": 0.8369869986463987,
+  "identified_customers_complete_months": 4297,
+  "month1_jan_to_oct_cohort_customers": 3089,
+  "month1_jan_to_oct_active_customers": 616,
+  "month1_jan_to_oct_weighted_retention": 0.19941728714794432,
+  "repeat_customer_share": 0.6420758668838724,
+  "repeat_customer_positive_sales_share": 0.9247306899180708,
+  "duplicate_sensitivity_sales_delta_pct": 0.23505827864599318
+}
